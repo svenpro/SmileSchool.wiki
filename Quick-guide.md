@@ -10,7 +10,7 @@ _In your project folder_
 **Workflou**
 1) Update develop branch `git pull origin develop`
 2) Create your branch `git checkout -b my_custom_branch`
-3) Add all changes 'git add .'
+3) Add all changes `git add .`
 4) Commit your changes 'git commit -m `git commit -m "my best commit"`
 5) Push your local changes to remote repo `git push origin my_custom_branch`
 
