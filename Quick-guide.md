@@ -2,8 +2,6 @@
 
 ### **Install Guide** 
 1) Create folder with future project on your machine.
-
-_In your project folder_
 2) Clone SmileSchool repo `git clone https://github.com/svenpro/SmileSchool.git`
 3) Init git `git init`
 4) Set remote repo `git remote add origin https://github.com/svenpro/SmileSchool.git`
